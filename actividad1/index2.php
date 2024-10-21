@@ -16,7 +16,7 @@
  * d) Si la nota está entre 8 y 9 -> “notable”
  * e) Si la nota es 10 -> “sobresaliente”
  * Nota: Las notas < que 5 deben aparecer coloreadas en rojo y las mayores que 5 en verde.
- * Utiliza la sentencia for
+ * Utiliza la sentencia if-else
  */
 
 
